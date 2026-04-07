@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-size: 42px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.play-btn {
+    margin-top: 20px;
+    font-size: 30px;
+    border: 2px solid white;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Quote Section */
+.quote {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background: #f2f2f2;
+    flex-wrap: wrap;
+}
+
+.quote-text {
+    width: 50%;
+    font-size: 18px;
+}
+
+.quote-img img {
+    width: 260px;
+    border-radius: 10px;
+}
+
+/* Biography */
+.bio {
+    background: black;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.bio h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.bio p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .quote {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .quote-text {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
